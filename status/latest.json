@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-03T05:47:27+08:00",
+  "captured_at": "2026-12-04T09:17:04+08:00",
   "fresh": true,
   "source_url": "http://www.cjh.com.cn/sqindex.html",
   "upstream_repository": "https://github.com/cxumol/LongRiver",
@@ -92,12 +92,11 @@
     "2026-11",
     "2026-12"
   ],
-  "direct_source_error": "URLError",
-  "source": "upstream_fallback",
+  "source": "official",
   "station_count": 14,
-  "oldest_observed_at": "2026-12-01T11:00:00+08:00",
-  "latest_observed_at": "2026-12-01T11:00:00+08:00",
-  "oldest_age_hours": 42.791,
+  "oldest_observed_at": "2026-12-04T09:00:00+08:00",
+  "latest_observed_at": "2026-12-04T09:00:00+08:00",
+  "oldest_age_hours": 0.285,
   "station_ids": [
     "60105400",
     "60106980",
