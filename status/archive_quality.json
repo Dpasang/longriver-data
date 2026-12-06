@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-05T16:09:13+08:00",
-  "upstream_commit": "22a4f313192718690f4f7c9dc52399dfb4670f2f",
+  "checked_at": "2026-12-06T15:54:30+08:00",
+  "upstream_commit": "a45b904641a176c677235d51ba710039724c53d2",
   "csv_files_with_issues": 94,
   "csv_rows_with_issues": 20823,
   "json_files_with_issues": 1,
