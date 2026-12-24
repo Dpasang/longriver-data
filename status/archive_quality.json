@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-23T14:20:37+08:00",
-  "upstream_commit": "bff9d5bb8190710239342e4ab6020e6fc1c41756",
+  "checked_at": "2026-12-24T14:29:42+08:00",
+  "upstream_commit": "4ccd05cb596995f34fae331e2958c3212a040229",
   "csv_files_with_issues": 94,
-  "csv_rows_with_issues": 20831,
+  "csv_rows_with_issues": 20832,
   "json_files_with_issues": 1,
   "json_rows_with_issues": 1,
   "policy": "Preserve upstream bytes; flagged CSVs are not analysis-ready. Prefer corresponding JSON.",
@@ -567,7 +567,7 @@
     },
     {
       "path": "2026-12/长江干流_三峡水库.csv",
-      "issue_rows": 9,
+      "issue_rows": 10,
       "first_issue_line": 4,
       "header_valid": true
     }
