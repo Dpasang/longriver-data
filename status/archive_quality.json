@@ -1,8 +1,8 @@
 {
-  "checked_at": "2027-01-01T15:22:41+08:00",
-  "upstream_commit": "627479a7dcb787877db6aea7dbc941c699b7e17f",
+  "checked_at": "2027-01-02T14:52:52+08:00",
+  "upstream_commit": "29cb83308e5a1440c49e538eaf7ea53339bd142e",
   "csv_files_with_issues": 108,
-  "csv_rows_with_issues": 20848,
+  "csv_rows_with_issues": 20876,
   "json_files_with_issues": 1,
   "json_rows_with_issues": 1,
   "policy": "Preserve upstream bytes; flagged CSVs are not analysis-ready. Prefer corresponding JSON.",
@@ -573,85 +573,85 @@
     },
     {
       "path": "2027-01/乌江_武隆.csv",
-      "issue_rows": 1,
+      "issue_rows": 3,
       "first_issue_line": 3,
       "header_valid": true
     },
     {
       "path": "2027-01/汉江_丹江口水库.csv",
-      "issue_rows": 1,
+      "issue_rows": 3,
       "first_issue_line": 3,
       "header_valid": true
     },
     {
       "path": "2027-01/汉江_龙王庙.csv",
-      "issue_rows": 1,
+      "issue_rows": 3,
       "first_issue_line": 3,
       "header_valid": true
     },
     {
       "path": "2027-01/洞庭湖湖口_七里山.csv",
-      "issue_rows": 1,
+      "issue_rows": 3,
       "first_issue_line": 3,
       "header_valid": true
     },
     {
       "path": "2027-01/鄱阳湖_湖口.csv",
-      "issue_rows": 1,
+      "issue_rows": 3,
       "first_issue_line": 3,
       "header_valid": true
     },
     {
       "path": "2027-01/长江_茅坪(二).csv",
-      "issue_rows": 1,
+      "issue_rows": 3,
       "first_issue_line": 3,
       "header_valid": true
     },
     {
       "path": "2027-01/长江干流_三峡水库.csv",
-      "issue_rows": 1,
+      "issue_rows": 3,
       "first_issue_line": 3,
       "header_valid": true
     },
     {
       "path": "2027-01/长江干流_九江.csv",
-      "issue_rows": 1,
+      "issue_rows": 3,
       "first_issue_line": 3,
       "header_valid": true
     },
     {
       "path": "2027-01/长江干流_大通.csv",
-      "issue_rows": 1,
+      "issue_rows": 3,
       "first_issue_line": 3,
       "header_valid": true
     },
     {
       "path": "2027-01/长江干流_宜昌.csv",
-      "issue_rows": 1,
+      "issue_rows": 3,
       "first_issue_line": 3,
       "header_valid": true
     },
     {
       "path": "2027-01/长江干流_寸滩.csv",
-      "issue_rows": 1,
+      "issue_rows": 3,
       "first_issue_line": 3,
       "header_valid": true
     },
     {
       "path": "2027-01/长江干流_汉口.csv",
-      "issue_rows": 1,
+      "issue_rows": 3,
       "first_issue_line": 3,
       "header_valid": true
     },
     {
       "path": "2027-01/长江干流_沙市.csv",
-      "issue_rows": 1,
+      "issue_rows": 3,
       "first_issue_line": 3,
       "header_valid": true
     },
     {
       "path": "2027-01/长江干流_莲花塘.csv",
-      "issue_rows": 1,
+      "issue_rows": 3,
       "first_issue_line": 3,
       "header_valid": true
     }
